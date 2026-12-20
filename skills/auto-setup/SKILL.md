@@ -257,7 +257,7 @@ vim brand-context.md
 
 ## Credits
 
-Built by @namanwtf (https://twitter.com/namanwtf)
+Built by @namanwtf (https://x.com/namanwtf)
 
 Auto-discovery powered by:
 - Website scraping (Puppeteer)

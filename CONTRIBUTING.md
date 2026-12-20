@@ -237,7 +237,7 @@ Contributors will be:
 
 - **General:** GitHub Discussions
 - **Bugs:** GitHub Issues
-- **Direct:** [@namanwtf](https://twitter.com/namanwtf)
+- **Direct:** [@namanwtf](https://x.com/namanwtf)
 
 ---
 

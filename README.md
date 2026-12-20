@@ -7,7 +7,7 @@
 [![Skills](https://img.shields.io/badge/Skills-46-blue)](https://github.com/namanwtf/brand-marketing-team/tree/main/skills)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/namanwtf/brand-marketing-team?style=social)](https://github.com/namanwtf/brand-marketing-team/stargazers)
-[![Author](https://img.shields.io/badge/Author-@namanwtf-orange)](https://twitter.com/namanwtf)
+[![Author](https://img.shields.io/badge/Author-@namanwtf-orange)](https://x.com/namanwtf)
 
 **46 Autonomous Marketing Agents | OpenClaw Native | Universal Framework**
 
@@ -381,7 +381,7 @@ Original: https://github.com/namanwtf/brand-marketing-team
 
 ## Connect
 
-- **Author:** [@namanwtf](https://twitter.com/namanwtf)
+- **Author:** [@namanwtf](https://x.com/namanwtf)
 - **GitHub:** [namanwtf](https://github.com/namanwtf)
 - **Project:** [brand-marketing-team](https://github.com/namanwtf/brand-marketing-team)
 

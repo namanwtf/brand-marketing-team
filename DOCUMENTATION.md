@@ -77,7 +77,7 @@ All 30 skills have detailed documentation:
 
 ## Support
 
-- **Twitter:** [@namanwtf](https://twitter.com/namanwtf)
+- **Twitter:** [@namanwtf](https://x.com/namanwtf)
 - **GitHub Issues:** [Report bugs](https://github.com/namanwtf/brand-marketing-team/issues)
 - **Discussions:** [Ask questions](https://github.com/namanwtf/brand-marketing-team/discussions)
 
@@ -101,6 +101,6 @@ See [LICENSE](LICENSE) for full attribution requirements.
 
 **[⭐ Star This Repo](https://github.com/namanwtf/brand-marketing-team)**
 
-Built with ❤️ by [@namanwtf](https://twitter.com/namanwtf)
+Built with ❤️ by [@namanwtf](https://x.com/namanwtf)
 
 </div>
