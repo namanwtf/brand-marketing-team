@@ -4,14 +4,14 @@
 
 **The World's Largest Open-Source AI Marketing Department**
 
-[![Skills](https://img.shields.io/badge/Skills-46-blue)](https://github.com/namanwtf/brand-marketing-team/tree/main/skills)
+[![Skills](https://img.shields.io/badge/Skills-45-blue)](https://github.com/namanwtf/brand-marketing-team/tree/main/skills)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/namanwtf/brand-marketing-team?style=social)](https://github.com/namanwtf/brand-marketing-team/stargazers)
 [![Author](https://img.shields.io/badge/Author-@namanwtf-orange)](https://x.com/namanwtf)
 
-**46 Autonomous Marketing Agents | OpenClaw Native | Universal Framework**
+**45 Autonomous Marketing Agents | OpenClaw Native | Universal Framework**
 
-[Installation](#installation) • [Documentation](#documentation) • [Skills](#all-46-skills) • [Contributing](#contributing)
+[Installation](#installation) • [Documentation](#documentation) • [Skills](#all-45-skills) • [Contributing](#contributing)
 
 </div>
 
@@ -21,7 +21,7 @@
 
 1. [What is This?](#what-is-this)
 2. [Installation](#installation)
-3. [All 46 Skills](#all-46-skills)
+3. [All 45 Skills](#all-45-skills)
 4. [Quick Start](#quick-start)
 5. [Documentation](#documentation)
 6. [Architecture](#architecture)
@@ -34,11 +34,11 @@
 
 ## What is This?
 
-Brand Marketing Team is the **world's most comprehensive open-source AI marketing framework**. It deploys 46 autonomous agents that handle every aspect of marketing—from competitive intelligence to viral growth.
+Brand Marketing Team is the **world's most comprehensive open-source AI marketing framework**. It deploys 45 autonomous agents that handle every aspect of marketing—from competitive intelligence to viral growth.
 
 ### Key Features
 
-- 🎯 **46 Specialized Agents** - Each masters one marketing discipline
+- 🎯 **45 Specialized Agents** - Each masters one marketing discipline
 - 🤖 **Autonomous Operation** - Works 24/7 without manual intervention
 - ⚡ **OpenClaw Native** - Designed specifically for OpenClaw integration
 - 🌐 **Universal** - Works for any brand, any industry, any market
@@ -52,7 +52,7 @@ Brand Marketing Team is the **world's most comprehensive open-source AI marketin
 ### Option 1: OpenClaw (Recommended - 30 seconds)
 
 ```bash
-# Install all 46 skills at once
+# Install all 45 skills at once
 openclaw skills install https://github.com/namanwtf/brand-marketing-team
 
 # Activate
@@ -77,9 +77,9 @@ npx brand-marketing-team init my-brand
 
 ---
 
-## All 46 Skills
+## All 45 Skills
 
-### Core Marketing (16)
+### Core Marketing (15)
 
 | Skill | Command | Purpose |
 |-------|---------|---------|
@@ -87,7 +87,6 @@ npx brand-marketing-team init my-brand
 | **analytics-dashboard** | `@analytics-dashboard view` | Performance tracking |
 | **auto-setup** | `@auto-setup init` | 60-second brand discovery |
 | **community-manager** | `@community-manager setup` | Discord/Reddit management |
-| **competitive-intel** | `@competitive-intel watch` | 24/7 competitor monitoring |
 | **content-calendar** | `@content-calendar plan` | Automated scheduling |
 | **copy-editing** | `@copy-editing edit` | Grammar and style optimization |
 | **copywriting** | `@copywriting create` | Brand-voice conversion copy |
